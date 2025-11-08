@@ -1,3 +1,8 @@
 fastapi
 uvicorn
-python-multipart
+requests
+python-dotenv
+fitz
+python-docx
+google-generativeai
+requests
