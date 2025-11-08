@@ -22,9 +22,10 @@ export default function Chatbot() {
     setIsTyping(true); 
 
     try {
-      const res = await axios.post("http://127.0.0.1:8000/api/chat/", {
-        message: question,
-      });
+      const res = await axios.post("https://ai-legal-assistant-5sdu.onrender.com/api/chat/", {
+  message: question,
+});
+
 
       const bot = { from: "bot", text: res.data.reply };
       setMessages((m) => [...m, bot]);

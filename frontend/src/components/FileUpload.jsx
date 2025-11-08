@@ -12,7 +12,7 @@ export default function FileUpload(){
     fd.append("file", file);
     try{
       setLoading(true);
-      const res = await axios.post("http://localhost:8000/api/upload/", fd, {
+      const res = await axios.post("https://ai-legal-assistant-5sdu.onrender.com/api/upload/", fd, {
   headers: { "Content-Type": "multipart/form-data" },
 });
 
