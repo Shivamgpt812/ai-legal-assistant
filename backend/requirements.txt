@@ -4,5 +4,6 @@ requests
 python-dotenv
 PyMuPDF
 python-docx
+python-multipart
 google-generativeai
 requests
